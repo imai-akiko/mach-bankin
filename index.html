@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>鈑金・板金修理 | マッハ車検 愛知三好店</title>
+<meta name="description" content="マッハ車検愛知三好店の鈑金修理。ちょっとしたキズ・へこみから事故修理まで、熟練技術者が対応。お気軽にお見積もりください。TEL:0561-76-3555">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; color: #222; background: #fff; font-size: 16px; line-height: 1.7; }
+  img { max-width: 100%; height: auto; display: block; }
+  a { text-decoration: none; color: inherit; }
+
+  /* ===== HEADER ===== */
+  .header {
+    background: #fff;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid #c8000f;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  }
+  .header-logo img { height: 44px; }
+  .header-tel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #c8000f;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 18px;
+    color: #fff;
+    letter-spacing: 0.02em;
+  }
+  .header-tel span { font-size: 12px; font-weight: 700; }
+
+  /* ===== HERO ===== */
+  .hero {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-img-wrapper {
+    width: 100%;
+    max-height: 520px;
+    overflow: hidden;
+    position: relative;
+  }
+  .hero-img-wrapper img { width: 100%; object-fit: cover; filter: brightness(0.55); }
+  .hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 92%;
+  }
+  .hero-catch {
+    font-size: clamp(28px, 5vw, 52px);
+    font-weight: 900;
+    line-height: 1.2;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+    margin-bottom: 12px;
+  }
+  .hero-catch .yellow { color: #c8000f; }
+  .hero-sub {
+    font-size: clamp(14px, 2.5vw, 20px);
+    color: #eee;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.8);
+    margin-bottom: 24px;
+  }
+  .hero-cta {
+    display: inline-block;
+    background: #c8000f;
+    color: #fff;
+    font-size: clamp(16px, 2.5vw, 22px);
+    font-weight: 900;
+    padding: 16px 40px;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+    transition: background 0.2s;
+  }
+  .hero-cta:hover { background: #a0000c; }
+
+  /* ===== APPEAL BAR ===== */
+  .appeal-bar {
+    background: #c8000f;
+    padding: 18px 20px;
+    text-align: center;
+  }
+  .appeal-bar p {
+    font-size: clamp(14px, 2.2vw, 20px);
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.5;
+  }
+
+  /* ===== SECTION COMMON ===== */
+  .section { padding: 64px 20px; }
+  .section-inner { max-width: 900px; margin: 0 auto; }
+  .section-title {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .section-title .en {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: #c8000f;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .section-title h2 {
+    font-size: clamp(22px, 4vw, 36px);
+    font-weight: 900;
+    line-height: 1.3;
+  }
+  .section-title .accent { color: #c8000f; }
+
+  /* ===== PROBLEM SECTION ===== */
+  .problem { background: #f7f7f7; }
+  .problem-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+  .problem-item {
+    background: #fff;
+    border-left: 5px solid #c8000f;
+    padding: 16px 20px;
+    border-radius: 0 4px 4px 0;
+    font-size: 15px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .problem-item .icon { font-size: 24px; }
+  .problem-answer {
+    background: #c8000f;
+    color: #fff;
+    border-radius: 6px;
+    padding: 24px 28px;
+    text-align: center;
+    font-size: clamp(16px, 2.5vw, 22px);
+    font-weight: 700;
+    line-height: 1.6;
+  }
+  .problem-answer .big { font-size: clamp(22px, 4vw, 34px); color: #fff; }
+
+  /* ===== STRENGTHS ===== */
+  .strengths { background: #fff; }
+  .strength-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+  .strength-card {
+    background: #fff;
+    color: #222;
+    border-radius: 8px;
+    padding: 28px 20px;
+    text-align: center;
+    border: 2px solid #c8000f;
+  }
+  .strength-card .num {
+    font-size: 40px;
+    font-weight: 900;
+    color: #c8000f;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .strength-card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .strength-card p {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.6;
+  }
+
+  /* ===== PRICE SECTION ===== */
+  .price { background: #f0f0f0; }
+  .price-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  }
+  .price-table thead tr { background: #c8000f; color: #fff; }
+  .price-table thead th { padding: 14px 16px; text-align: left; font-weight: 700; }
+  .price-table tbody tr:nth-child(even) { background: #f9f9f9; }
+  .price-table tbody td { padding: 14px 16px; border-bottom: 1px solid #eee; }
+  .price-table .price-val { font-weight: 700; font-size: 17px; color: #c8000f; }
+  .price-note {
+    font-size: 12px;
+    color: #888;
+    margin-top: 10px;
+    text-align: right;
+  }
+
+  /* ===== FLOW SECTION ===== */
+  .flow { background: #fff; }
+  .flow-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    position: relative;
+  }
+  .flow-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 24px 0;
+    border-bottom: 1px dashed #ddd;
+  }
+  .flow-step:last-child { border-bottom: none; }
+  .flow-num {
+    background: #c8000f;
+    color: #fff;
+    font-weight: 900;
+    font-size: 20px;
+    min-width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .flow-content h3 { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+  .flow-content p { font-size: 14px; color: #555; }
+
+  /* ===== GALLERY ===== */
+  .gallery { background: #ededed; }
+  .gallery .section-title h2 { color: #222; }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+  }
+  .gallery-card {
+    background: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+  }
+  .gallery-card img { width: 100%; height: 200px; object-fit: cover; }
+  .gallery-card-label {
+    padding: 10px 14px;
+    font-size: 13px;
+    color: #444;
+  }
+  .gallery-card-label strong { color: #c8000f; font-size: 15px; display: block; }
+
+  /* ===== CTA SECTION ===== */
+  .cta-section {
+    background: #c8000f;
+    padding: 56px 20px;
+    text-align: center;
+  }
+  .cta-section h2 {
+    font-size: clamp(22px, 4vw, 36px);
+    font-weight: 900;
+    color: #fff;
+    margin-bottom: 12px;
+    line-height: 1.3;
+  }
+  .cta-section p {
+    font-size: 15px;
+    color: #fdd;
+    margin-bottom: 32px;
+  }
+  .cta-tel-box {
+    display: inline-block;
+    background: #fff;
+    color: #c8000f;
+    border-radius: 8px;
+    padding: 20px 40px;
+    font-size: clamp(28px, 5vw, 44px);
+    font-weight: 900;
+    letter-spacing: 0.04em;
+    margin-bottom: 16px;
+  }
+  .cta-tel-box .tel-label {
+    font-size: 13px;
+    font-weight: 400;
+    color: #888;
+    display: block;
+    margin-bottom: 4px;
+  }
+  .cta-hours {
+    font-size: 13px;
+    color: #fdd;
+  }
+
+  /* ===== ACCESS SECTION ===== */
+  .access { background: #f7f7f7; padding: 56px 20px; }
+  .access-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+  .access-info h2 { font-size: 22px; font-weight: 900; margin-bottom: 16px; }
+  .access-info dl { font-size: 14px; }
+  .access-info dt { font-weight: 700; color: #c8000f; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 12px; }
+  .access-info dd { margin-left: 0; font-size: 15px; margin-top: 4px; }
+  .access-map iframe { width: 100%; height: 280px; border: none; border-radius: 6px; }
+
+  /* ===== FOOTER ===== */
+  .footer {
+    background: #222;
+    color: #aaa;
+    padding: 32px 20px;
+    text-align: center;
+    font-size: 12px;
+  }
+  .footer img { height: 36px; margin: 0 auto 12px; }
+
+  /* ===== SP RESPONSIVE ===== */
+  @media (max-width: 600px) {
+    .header-tel { font-size: 14px; padding: 6px 10px; }
+    .hero-img-wrapper { max-height: 340px; }
+    .access-inner { grid-template-columns: 1fr; }
+    .flow-step { flex-direction: row; }
+    .price-table thead th, .price-table tbody td { padding: 10px 10px; font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <div class="header-logo">
+    <a href="https://mach555-miyoshi.com/">
+      <img src="https://mach555-miyoshi.com/wp-content/themes/original/asset/img/logo.png" alt="マッハ車検 愛知三好店">
+    </a>
+  </div>
+  <a href="tel:0561763555" class="header-tel">
+    <span>無料相談</span>
+    0561-76-3555
+  </a>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-img-wrapper">
+    <img src="https://mach555-miyoshi.com/wp-content/themes/original/asset/img/top/safe_factory-area_factory.jpg" alt="マッハ車検 工場">
+  </div>
+  <div class="hero-text">
+    <p class="hero-catch">
+      キズ・へこみ、<br>
+      <span class="yellow">マッハ車検に</span><br>
+      おまかせください。
+    </p>
+    <p class="hero-sub">車検だけじゃない。鈑金修理もマッハ車検へ。</p>
+    <a href="tel:0561763555" class="hero-cta">📞 今すぐ無料お見積もり</a>
+  </div>
+</section>
+
+<!-- ===== APPEAL BAR ===== -->
+<div class="appeal-bar">
+  <p>
+    愛知三好店は<strong>車検 × 鈑金</strong>を一括対応！　修理から車検まで、ワンストップでお任せいただけます。
+  </p>
+</div>
+
+<!-- ===== PROBLEM SECTION ===== -->
+<section class="section problem">
+  <div class="section-inner">
+    <div class="section-title">
+      <span class="en">Your Troubles</span>
+      <h2>こんなお悩みありませんか？</h2>
+    </div>
+    <div class="problem-list">
+      <div class="problem-item"><span class="icon">😟</span>駐車場でぶつけてしまった…</div>
+      <div class="problem-item"><span class="icon">😟</span>もらい傷・こすり傷が気になる</div>
+      <div class="problem-item"><span class="icon">😟</span>バンパーが割れてしまった</div>
+      <div class="problem-item"><span class="icon">😟</span>どこに頼めばいいか分からない</div>
+      <div class="problem-item"><span class="icon">😟</span>ディーラーだと高そうで怖い</div>
+      <div class="problem-item"><span class="icon">😟</span>保険を使うべきか迷っている</div>
+    </div>
+    <div class="problem-answer">
+      <p>そのまま放置していませんか？<br>
+      <span class="big">マッハ車検の鈑金なら<br>まずは無料でご相談いただけます！</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STRENGTHS ===== -->
+<section class="section strengths">
+  <div class="section-inner">
+    <div class="section-title">
+      <span class="en">Our Strengths</span>
+      <h2>マッハ車検の鈑金が<span class="accent">選ばれる理由</span></h2>
+    </div>
+    <div class="strength-grid">
+      <div class="strength-card">
+        <div class="num">01</div>
+        <h3>熟練技術者が対応</h3>
+        <p>長年の経験を持つ鈑金職人が丁寧に修理。仕上がりのクオリティにこだわります。</p>
+      </div>
+      <div class="strength-card">
+        <div class="num">02</div>
+        <h3>明朗会計・見積り無料</h3>
+        <p>作業前に必ずお見積りをご提示。追加費用が発生する場合は必ずご確認します。</p>
+      </div>
+      <div class="strength-card">
+        <div class="num">03</div>
+        <h3>車検と同時対応OK</h3>
+        <p>鈑金修理と車検を同時進行。無駄な入庫日数を減らし、スピーディに納車します。</p>
+      </div>
+      <div class="strength-card">
+        <div class="num">04</div>
+        <h3>保険対応もサポート</h3>
+        <p>自動車保険の利用についても丁寧にご案内。面倒な手続きもお気軽にご相談ください。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRICE SECTION ===== -->
+<section class="section price">
+  <div class="section-inner">
+    <div class="section-title">
+      <span class="en">Price Guide</span>
+      <h2>鈑金修理 <span class="accent">料金の目安</span></h2>
+    </div>
+    <table class="price-table">
+      <thead>
+        <tr>
+          <th>修理内容</th>
+          <th>修理範囲の目安</th>
+          <th>料金目安（税込）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>ドアのこすり傷・小さなへこみ</td>
+          <td>5cm以下</td>
+          <td class="price-val">¥3,300〜</td>
+        </tr>
+        <tr>
+          <td>バンパーのキズ・割れ</td>
+          <td>部分修理</td>
+          <td class="price-val">¥11,000〜</td>
+        </tr>
+        <tr>
+          <td>ドアパネルのへこみ・キズ</td>
+          <td>1パネル</td>
+          <td class="price-val">¥22,000〜</td>
+        </tr>
+        <tr>
+          <td>フェンダー・ボンネット修理</td>
+          <td>1パネル</td>
+          <td class="price-val">¥33,000〜</td>
+        </tr>
+        <tr>
+          <td>事故修理（複数パネル）</td>
+          <td>要相談</td>
+          <td class="price-val">お見積り</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="price-note">※上記は目安です。傷の状態・範囲により変動します。まずはお気軽にご相談ください。</p>
+  </div>
+</section>
+
+<!-- ===== FLOW SECTION ===== -->
+<section class="section flow">
+  <div class="section-inner">
+    <div class="section-title">
+      <span class="en">Flow</span>
+      <h2>修理の<span class="accent">かんたん3ステップ</span></h2>
+    </div>
+    <div class="flow-steps">
+      <div class="flow-step">
+        <div class="flow-num">1</div>
+        <div class="flow-content">
+          <h3>お電話 or ご来店</h3>
+          <p>お気軽にお電話ください。傷の状態をお伝えいただくだけで概算費用をお伝えできます。ご来店いただければ現車確認のうえ正確なお見積りをご提示します。</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">2</div>
+        <div class="flow-content">
+          <h3>無料お見積り・ご確認</h3>
+          <p>修理内容・費用・納期をご提案します。ご納得いただいてから作業開始。追加費用が発生する場合は必ず事前にご連絡します。</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">3</div>
+        <div class="flow-content">
+          <h3>修理・納車</h3>
+          <p>熟練職人が丁寧に修理。納車時にしっかりご確認いただいてから完了です。万一ご不満な点があればお申し付けください。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="section gallery">
+  <div class="section-inner">
+    <div class="section-title">
+      <span class="en">Our Shop</span>
+      <h2>マッハ車検 愛知三好店</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-card">
+        <img src="https://mach555-miyoshi.com/wp-content/themes/original/asset/img/top/safe_factory-area_factory.jpg" alt="工場内">
+        <div class="gallery-card-label">
+          <strong>充実した設備の工場</strong>
+          鈑金から車検まで一括対応できる自社工場完備
+        </div>
+      </div>
+      <div class="gallery-card">
+        <img src="https://mach555-miyoshi.com/wp-content/themes/original/asset/img/top/safe_check-area_place.jpg" alt="点検スペース">
+        <div class="gallery-card-label">
+          <strong>丁寧な点検・作業</strong>
+          ひとつひとつの工程を確認しながら進めます
+        </div>
+      </div>
+      <div class="gallery-card">
+        <img src="https://mach555-miyoshi.com/wp-content/themes/original/asset/img/top/safe_check-area_sheet.jpg" alt="点検シート">
+        <div class="gallery-card-label">
+          <strong>明朗な点検シート</strong>
+          作業内容をすべて書面でご確認いただけます
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA SECTION ===== -->
+<section class="cta-section">
+  <h2>キズ・へこみのご相談は<br>まずはお気軽に！</h2>
+  <p>見積りは無料です。お電話またはご来店にてお気軽にご相談ください。</p>
+  <div>
+    <a href="tel:0561763555" class="cta-tel-box">
+      <span class="tel-label">☎ 無料お見積り・ご相談</span>
+      0561-76-3555
+    </a>
+  </div>
+  <p class="cta-hours">受付時間：9:00〜12:00 / 13:00〜17:00　定休日：火曜日・祝日</p>
+</section>
+
+<!-- ===== ACCESS SECTION ===== -->
+<section class="access">
+  <div class="access-inner">
+    <div class="access-info">
+      <h2>マッハ車検 愛知三好店</h2>
+      <dl>
+        <dt>住所</dt>
+        <dd>〒470-0224<br>愛知県みよし市三好町中鯰ヶ池83-1</dd>
+        <dt>電話 / FAX</dt>
+        <dd>TEL: 0561-76-3555<br>FAX: 0561-76-3557</dd>
+        <dt>営業時間</dt>
+        <dd>9:00〜12:00 / 13:00〜17:00</dd>
+        <dt>定休日</dt>
+        <dd>火曜日・祝日</dd>
+      </dl>
+    </div>
+    <div class="access-map">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3266.0!2d137.074!3d35.069!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z5oSb5bed5LyK5qmf5bm0!5e0!3m2!1sja!2sjp!4v1"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="マッハ車検 愛知三好店 地図">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <img src="https://mach555-miyoshi.com/wp-content/themes/original/asset/img/logo.png" alt="マッハ車検 愛知三好店">
+  <p>〒470-0224 愛知県みよし市三好町中鯰ヶ池83-1　TEL: 0561-76-3555</p>
+  <p style="margin-top:8px;">&copy; マッハ車検 愛知三好店 All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
